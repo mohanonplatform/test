@@ -30,7 +30,7 @@ If you have any questions hit `?` in the bottom left > Contact us.
 <team name="Mohantestworkspace"/>
 </issue>
 
-<primary-directive-thread comment-id="3ec42947-72e4-44af-ac2e-3c0c43cf54a8"><comment author="Testing Platformsh Users" created-at="2026-04-25T07:08:53.532Z"><user id="f9a9c9bd-2875-4ebd-a67b-c1c32cb51c67">mohantestbot</user> test</comment></primary-directive-thread>
+<primary-directive-thread comment-id="97aa2c3e-6e8e-4bea-8876-23fc914dece1"><comment author="Testing Platformsh Users" created-at="2026-04-25T07:14:03.113Z"><user id="f9a9c9bd-2875-4ebd-a67b-c1c32cb51c67">mohantestbot</user> test</comment></primary-directive-thread>
 
 <other-thread comment-id="4769b97a-02ef-48df-a644-12912208ca0c">
 <comment author="Testing Platformsh Users" created-at="2026-04-25T06:04:04.905Z"><user id="f9a9c9bd-2875-4ebd-a67b-c1c32cb51c67">mohantestbot</user> test</comment>
@@ -120,5 +120,38 @@ fatal: unable to access '[https://github.com/mohanonplatform/test.git/](<https:/
 </comment>
 </other-thread>
 
+<other-thread comment-id="3ec42947-72e4-44af-ac2e-3c0c43cf54a8">
+<comment author="Testing Platformsh Users" created-at="2026-04-25T07:08:53.532Z"><user id="f9a9c9bd-2875-4ebd-a67b-c1c32cb51c67">mohantestbot</user> test</comment>
+<comment author="mohantestbot" created-at="2026-04-25T07:09:04.923Z">Failed to create MR: activity error (type: PushAndCreateMR, scheduledEventID: 35, startedEventID: 36, identity: 2085515@mohans-pop-os@): failed to create PR: github PR creation failed (422): {"message":"Validation Failed","errors":\[{"resource":"PullRequest","field":"base","code":"invalid"}\],"documentation_url":"[https://docs.github.com/rest/pulls/pulls#create-a-pull-request","status":"422](<https://docs.github.com/rest/pulls/pulls#create-a-pull-request%22,%22status%22:%22422>)"} (type: wrapError, retryable: true): github PR creation failed (422): {"message":"Validation Failed","errors":\[{"resource":"PullRequest","field":"base","code":"invalid"}\],"documentation_url":"[https://docs.github.com/rest/pulls/pulls#create-a-pull-request","status":"422](<https://docs.github.com/rest/pulls/pulls#create-a-pull-request%22,%22status%22:%22422>)"}</comment>
+</other-thread>
+
+<other-thread comment-id="cc9d38d3-f8c9-400f-a82e-6f1b6ca8bdb4">
+<comment author="Testing Platformsh Users" created-at="2026-04-25T07:10:21.596Z"><user id="f9a9c9bd-2875-4ebd-a67b-c1c32cb51c67">mohantestbot</user> test</comment>
+<comment author="mohantestbot" created-at="2026-04-25T07:10:30.832Z">
+Failed to clone repo: activity error (type: CloneRepo, scheduledEventID: 17, startedEventID: 18, identity: 2085515@mohans-pop-os@): git checkout failed: fatal: A branch named 'feature/import-your-data' already exists.
+: exit status 128 (type: wrapError, retryable: true): exit status 128 (type: ExitError, retryable: true)
+</comment>
+</other-thread>
+
+<other-thread comment-id="15671de7-fa1f-4110-bcdf-80d96ed45495">
+<comment author="Testing Platformsh Users" created-at="2026-04-25T07:11:49.872Z"><user id="f9a9c9bd-2875-4ebd-a67b-c1c32cb51c67">mohantestbot</user> test</comment>
+<comment author="mohantestbot" created-at="2026-04-25T07:12:01.312Z">Failed to create MR: activity error (type: PushAndCreateMR, scheduledEventID: 35, startedEventID: 36, identity: 2153313@mohans-pop-os@): failed to create PR: github PR creation failed (422): {"message":"Validation Failed","errors":\[{"resource":"PullRequest","field":"base","code":"invalid"}\],"documentation_url":"[https://docs.github.com/rest/pulls/pulls#create-a-pull-request","status":"422](<https://docs.github.com/rest/pulls/pulls#create-a-pull-request%22,%22status%22:%22422>)"} (type: wrapError, retryable: true): github PR creation failed (422): {"message":"Validation Failed","errors":\[{"resource":"PullRequest","field":"base","code":"invalid"}\],"documentation_url":"[https://docs.github.com/rest/pulls/pulls#create-a-pull-request","status":"422](<https://docs.github.com/rest/pulls/pulls#create-a-pull-request%22,%22status%22:%22422>)"}</comment>
+</other-thread>
+
+<other-thread comment-id="df7062d9-fad4-4fdb-89a6-62651d38abb6">
+<comment author="Testing Platformsh Users" created-at="2026-04-25T07:12:44.218Z"><user id="f9a9c9bd-2875-4ebd-a67b-c1c32cb51c67">mohantestbot</user> test</comment>
+<comment author="mohantestbot" created-at="2026-04-25T07:12:54.497Z">
+Failed to create MR: activity error (type: PushAndCreateMR, scheduledEventID: 35, startedEventID: 36, identity: 2156010@mohans-pop-os@): git push failed: To [https://github.com/mohanonplatform/test.git](<https://github.com/mohanonplatform/test.git>)
+ ! \[rejected\]        feature/import-your-data-2a391091 -> feature/import-your-data-2a391091 (fetch first)
+error: failed to push some refs to '[https://github.com/mohanonplatform/test.git](<https://github.com/mohanonplatform/test.git>)'
+hint: Updates were rejected because the remote contains work that you do
+hint: not have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+: exit status 1 (type: wrapError, retryable: true): exit status 1 (type: ExitError, retryable: true)
+</comment>
+</other-thread>
+
 This is a mock implementation created by the Obvious POC agent.
-Timestamp: 2026-04-25T12:38:57+05:30
+Timestamp: 2026-04-25T12:44:07+05:30
