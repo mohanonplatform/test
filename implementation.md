@@ -30,7 +30,7 @@ If you have any questions hit `?` in the bottom left > Contact us.
 <team name="Mohantestworkspace"/>
 </issue>
 
-<primary-directive-thread comment-id="3ec42947-72e4-44af-ac2e-3c0c43cf54a8"><comment author="Testing Platformsh Users" created-at="2026-04-25T07:08:53.532Z"><user id="f9a9c9bd-2875-4ebd-a67b-c1c32cb51c67">mohantestbot</user> test</comment></primary-directive-thread>
+<primary-directive-thread comment-id="15671de7-fa1f-4110-bcdf-80d96ed45495"><comment author="Testing Platformsh Users" created-at="2026-04-25T07:11:49.872Z"><user id="f9a9c9bd-2875-4ebd-a67b-c1c32cb51c67">mohantestbot</user> test</comment></primary-directive-thread>
 
 <other-thread comment-id="4769b97a-02ef-48df-a644-12912208ca0c">
 <comment author="Testing Platformsh Users" created-at="2026-04-25T06:04:04.905Z"><user id="f9a9c9bd-2875-4ebd-a67b-c1c32cb51c67">mohantestbot</user> test</comment>
@@ -120,5 +120,18 @@ fatal: unable to access '[https://github.com/mohanonplatform/test.git/](<https:/
 </comment>
 </other-thread>
 
+<other-thread comment-id="3ec42947-72e4-44af-ac2e-3c0c43cf54a8">
+<comment author="Testing Platformsh Users" created-at="2026-04-25T07:08:53.532Z"><user id="f9a9c9bd-2875-4ebd-a67b-c1c32cb51c67">mohantestbot</user> test</comment>
+<comment author="mohantestbot" created-at="2026-04-25T07:09:04.923Z">Failed to create MR: activity error (type: PushAndCreateMR, scheduledEventID: 35, startedEventID: 36, identity: 2085515@mohans-pop-os@): failed to create PR: github PR creation failed (422): {"message":"Validation Failed","errors":\[{"resource":"PullRequest","field":"base","code":"invalid"}\],"documentation_url":"[https://docs.github.com/rest/pulls/pulls#create-a-pull-request","status":"422](<https://docs.github.com/rest/pulls/pulls#create-a-pull-request%22,%22status%22:%22422>)"} (type: wrapError, retryable: true): github PR creation failed (422): {"message":"Validation Failed","errors":\[{"resource":"PullRequest","field":"base","code":"invalid"}\],"documentation_url":"[https://docs.github.com/rest/pulls/pulls#create-a-pull-request","status":"422](<https://docs.github.com/rest/pulls/pulls#create-a-pull-request%22,%22status%22:%22422>)"}</comment>
+</other-thread>
+
+<other-thread comment-id="cc9d38d3-f8c9-400f-a82e-6f1b6ca8bdb4">
+<comment author="Testing Platformsh Users" created-at="2026-04-25T07:10:21.596Z"><user id="f9a9c9bd-2875-4ebd-a67b-c1c32cb51c67">mohantestbot</user> test</comment>
+<comment author="mohantestbot" created-at="2026-04-25T07:10:30.832Z">
+Failed to clone repo: activity error (type: CloneRepo, scheduledEventID: 17, startedEventID: 18, identity: 2085515@mohans-pop-os@): git checkout failed: fatal: A branch named 'feature/import-your-data' already exists.
+: exit status 128 (type: wrapError, retryable: true): exit status 128 (type: ExitError, retryable: true)
+</comment>
+</other-thread>
+
 This is a mock implementation created by the Obvious POC agent.
-Timestamp: 2026-04-25T12:38:57+05:30
+Timestamp: 2026-04-25T12:41:53+05:30
